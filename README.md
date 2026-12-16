@@ -2,7 +2,7 @@
 
 Ye ek online shop ka project hai jisme payment ke liye teen gateway (Stripe, Razorpay, PayPal) ka code lagaya hai. Ek practice "Demo" gateway bhi hai jo bina account ke chalta hai.
 
-**Made by:** [Aapka naam]
+**Made by:** Pawar Dhruv Rakesh
 **Course / Module:** [Industry based module - Payment Gateway]
 **Date:** [Dec 2026]
 
